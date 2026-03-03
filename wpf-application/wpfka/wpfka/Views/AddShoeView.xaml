@@ -1,0 +1,91 @@
+﻿<Page x:Class="wpfka.Views.AddShoeView"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="800"
+      Title="AddShoeView"
+      Loaded="Page_Loaded">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="headerText" 
+                   Grid.Row="0" 
+                   Text="Добавление нового товара" 
+                   FontSize="24" 
+                   FontWeight="Bold" 
+                   Margin="0,0,0,20"/>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" MinWidth="150"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Text="Артикул:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+                <TextBox x:Name="articleTbox" Grid.Row="0" Grid.Column="1" Margin="10,5" MaxLength="6" IsReadOnly="{Binding ElementName=editModeChk, Path=IsChecked}"/>
+
+                <TextBlock Text="Название:" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+                <TextBox x:Name="nameTbox" Grid.Row="1" Grid.Column="1" Margin="10,5" MaxLength="50"/>
+
+                <TextBlock Text="Категория:" Grid.Row="2" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+                <ComboBox x:Name="categoryCbox" Grid.Row="2" Grid.Column="1" Margin="10,5" DisplayMemberPath="CategoryName" SelectedValuePath="CategoryId" />
+
+                <TextBlock Text="Производитель:" Grid.Row="3" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+                <ComboBox x:Name="manufacturerCbox" Grid.Row="3" Grid.Column="1" Margin="10,5" DisplayMemberPath="ManufacturerName" SelectedValuePath="ManufacturerId"/>
+
+                <TextBlock Text="Поставщик:" Grid.Row="4" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+                <ComboBox x:Name="supplierCbox" Grid.Row="4" Grid.Column="1" Margin="10,5" DisplayMemberPath="SupplierName" SelectedValuePath="SupplierId"/>
+
+                <!-- Единица измерения -->
+                <TextBlock Text="Единица измерения:" Grid.Row="5" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+                <ComboBox x:Name="unitCbox" Grid.Row="5" Grid.Column="1" Margin="10,5" DisplayMemberPath="UnitName" SelectedValuePath="UnitId"/>
+
+                <TextBlock Text="Цена:" Grid.Row="6" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+                <TextBox x:Name="priceTbox" Grid.Row="6" Grid.Column="1" Margin="10,5" MaxLength="6"/>
+
+                <TextBlock Text="Скидка (%):" Grid.Row="7" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+                <TextBox x:Name="discountTbox" Grid.Row="7" Grid.Column="1" Margin="10,5" Text="0" MaxLength="100"/>
+
+                <TextBlock Text="Количество на складе:" Grid.Row="8" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+                <TextBox x:Name="countTbox" Grid.Row="8" Grid.Column="1" Margin="10,5" MaxLength="6"/>
+
+                <TextBlock Text="Изображение:" Grid.Row="9" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+                <StackPanel Grid.Row="9" Grid.Column="1" Orientation="Horizontal" Margin="10,5">
+                    <Image x:Name="previewImage" Width="100" Height="100" Stretch="Uniform" Margin="0,0,10,0"/>
+                    <Button Content="Выбрать файл..." Click="SelectImageBtn_Click" Padding="15,5" MinWidth="120"/>
+                </StackPanel>
+
+                <TextBlock Text="Описание:" Grid.Row="10" Grid.Column="0" VerticalAlignment="Top" Margin="0,5"/>
+                <TextBox x:Name="descriptionTbox" Grid.Row="10" Grid.Column="1" Margin="10,5" AcceptsReturn="True" TextWrapping="Wrap" Height="100" MaxLength="70" VerticalScrollBarVisibility="Auto"/>
+
+            </Grid>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+            <Button Content="Сохранить" Click="SaveBtn_Click" Padding="20,10" FontSize="14" Margin="0,0,10,0" MinWidth="120" Background="green"/>
+            <Button Content="Отмена" Click="CancelBtn_Click" Padding="20,10" FontSize="14" MinWidth="120" Background="red"/>
+        </StackPanel>
+    </Grid>
+</Page>

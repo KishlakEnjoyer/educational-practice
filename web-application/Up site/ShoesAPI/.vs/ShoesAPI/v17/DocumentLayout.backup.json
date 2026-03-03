@@ -1,0 +1,318 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\controllers\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\controllers\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\pickuppoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\pickuppoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\ordergood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\ordergood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\good.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\good.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\userresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|c:\\users\\asus\\desktop\\up site\\shoesapi\\shoesapi\\models\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8C59D43-81F4-42DD-9E53-7886ECA6EB80}|ShoesAPI\\ShoesAPI.csproj|solutionrelative:shoesapi\\models\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 215,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f5cd1b51-c771-5648-966f-646d419b1e7c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PickupPoint.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\PickupPoint.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\PickupPoint.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\PickupPoint.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\PickupPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T17:13:11.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dtos.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\dtos.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\dtos.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\dtos.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\dtos.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T17:07:58.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Program.cs",
+              "RelativeToolTip": "ShoesAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T09:30:16.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Order.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T08:00:33.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Role.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:57:26.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\User.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAEwBoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:54:49.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\UserResponse.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\UserResponse.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\UserResponse.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\UserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:54:44.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Category.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:39:12.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Unit.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Unit.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\Unit.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Unit.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\Unit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:39:05.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\Supplier.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Supplier.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:39:02.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderGood.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\OrderGood.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\OrderGood.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\OrderGood.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\OrderGood.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:38:53.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Manufacturer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Manufacturer.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\Manufacturer.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Manufacturer.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\Manufacturer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:38:49.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Good.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Good.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Models\\Good.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Models\\Good.cs",
+              "RelativeToolTip": "ShoesAPI\\Models\\Good.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA6wB8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T07:37:47.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Controllers\\MainController.cs",
+              "RelativeDocumentMoniker": "ShoesAPI\\Controllers\\MainController.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\Up site\\ShoesAPI\\ShoesAPI\\Controllers\\MainController.cs",
+              "RelativeToolTip": "ShoesAPI\\Controllers\\MainController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T06:50:29.69Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 167,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{320fd13f-632f-4b16-9527-a1adfe555f6c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1740,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

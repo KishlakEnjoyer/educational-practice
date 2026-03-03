@@ -1,0 +1,268 @@
+[
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "AddGood",
+    "RelativePath": "api/Main/AddGood",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "good",
+        "Type": "ShoesAPI.Models.Good",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "AddGoodToCart",
+    "RelativePath": "api/Main/AddGoodToCart",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mailUser",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "goodArticle",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "Auth",
+    "RelativePath": "api/Main/Authorization",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userResp",
+        "Type": "ShoesAPI.Models.UserResponse",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "ClearCart",
+    "RelativePath": "api/Main/ClearCart",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mailUser",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "DeleteGood",
+    "RelativePath": "api/Main/DeleteGood/{goodArticle}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "goodArticle",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "GetAllGoods",
+    "RelativePath": "api/Main/GetAllGoods",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "GetCartForUser",
+    "RelativePath": "api/Main/GetCartForUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mailUser",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "GetGoodsWithFilters",
+    "RelativePath": "api/Main/GetGoodsWithFilters",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "searchTerm",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "supplierId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "sortBy",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "GetOrders",
+    "RelativePath": "api/Main/GetOrders",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "GetOrdersForUser",
+    "RelativePath": "api/Main/GetOrdersForUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mailUser",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "GetOrderStatuses",
+    "RelativePath": "api/Main/GetOrderStatuses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "GetPickupPoints",
+    "RelativePath": "api/Main/GetPickupPoints",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "GetSuppliers",
+    "RelativePath": "api/Main/GetSuppliers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "GetUsers",
+    "RelativePath": "api/Main/GetUsers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "OrderByUser",
+    "RelativePath": "api/Main/OrderByUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mailUser",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "pickup_id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "RemoveGoodFromCart",
+    "RelativePath": "api/Main/RemoveGoodFromCart",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mailUser",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "goodArticle",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShoesAPI.Controllers.MainController",
+    "Method": "UpdateGood",
+    "RelativePath": "api/Main/UpdateGood/{goodArticle}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "goodArticle",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedGood",
+        "Type": "ShoesAPI.Models.Good",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
